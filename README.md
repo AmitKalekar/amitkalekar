@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Amit Kalekar
+#  Hi, I'm Amit Kalekar
 
-### 🚀 Salesforce Developer | 3+ Years Experience
+###  Salesforce Developer | 3+ Years Experience
 
 📍 Pune, Maharashtra, India
 📧 [amitrrkalekar100@gmail.com](mailto:amitrrkalekar100@gmail.com)
